@@ -9,5 +9,27 @@ tools used to create and develop cshell:
 - terminal: Windows terminal (on Windows), bash (on linux)
 - for compiling shell: clang, lld (Windows) or ld (Linux)
 
+# compile
+tools needed:
+- C compiler (clang or gcc)
+- git
+- a fully working OS
+- Personal Computer with mouse (optional), keyboard and monitor
+- a internet or wifi connected to public internet (not recomended)
+
+on shell
+```sh
+git clone https://github.com/BSV2-star/cshell.git
+cd cshell
+clang *.c -o cshell
+```
+this will clone cshell repo to new folder, navigate to the folder and compile to binary
+for windows: just change the output file to cshell.exe
+
+to run the shell, type:
+```batch
+./cshell.exe
+```
+
 # disclaimer
 still on development and still have a bugs.
